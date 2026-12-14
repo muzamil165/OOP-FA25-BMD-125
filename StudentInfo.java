@@ -12,14 +12,14 @@ class Student implements StudentInfo, Result {
     private int rollNo;
     private int marks;
 
-    // Constructor
+    
     Student(String name, int rollNo, int marks) {
         this.name = name;
         this.rollNo = rollNo;
         this.marks = marks;
     }
 
-    // Setters
+   
     public void setName(String name) {
         this.name = name;
     }
@@ -32,7 +32,7 @@ class Student implements StudentInfo, Result {
         this.marks = marks;
     }
 
-    // Getters
+   
     public String getName() {
         return name;
     }
