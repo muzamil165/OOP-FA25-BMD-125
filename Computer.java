@@ -5,7 +5,7 @@ class Computer {
     int storagesize;
     int speed;
 
-    // Default constructor
+    
     Computer() {
         wordsize = 0;
         memorysize = 0;
@@ -13,7 +13,7 @@ class Computer {
         speed = 0;
     }
 
-    // Parameterized constructor
+    
     Computer(int wordsize, int memorysize, int storagesize, int speed) {
         this.wordsize = wordsize;
         this.memorysize = memorysize;
@@ -21,7 +21,7 @@ class Computer {
         this.speed = speed;
     }
 
-    // Display function
+    
     void display() {
         System.out.println("Word Size: " + wordsize + " bits");
         System.out.println("Memory Size: " + memorysize + " MB");
@@ -36,7 +36,7 @@ class Laptop extends Computer {
     double height;
     double weight;
 
-    // Default constructor
+   
     Laptop() {
         super();
         length = 0;
@@ -45,7 +45,7 @@ class Laptop extends Computer {
         weight = 0;
     }
 
-    // Parameterized constructor
+  
     Laptop(int wordsize, int memorysize, int storagesize, int speed,
            double length, double width, double height, double weight) {
 
@@ -57,7 +57,7 @@ class Laptop extends Computer {
         this.weight = weight;
     }
 
-    // Display function
+   
     @Override
     void display() {
         super.display();
@@ -72,13 +72,12 @@ class Laptop extends Computer {
  class Main {
     public static void main(String[] args) {
 
-        // Using default constructor
         Laptop l1 = new Laptop();
 
         System.out.println("Default Laptop Details:");
         l1.display();
 
-        // Using parameterized constructor
+        
         Laptop l2 = new Laptop(64, 8192, 512000, 3000,
                 15.6, 10.2, 0.8, 2.5);
 
